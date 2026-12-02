@@ -9,7 +9,7 @@
 - One source per artifact. Installs link to it; required copies are generated, marked as generated, and rebuilt by a documented command, never hand-edited.
 - Each harness should discover each skill only once.
 - Install tooling is safe to rerun, detects conflicts, and removes only what it owns.
-- Project-specific instructions and durable progress belong in that project's repository, not here and not in provider-private memory.
+- Project-specific instructions and durable progress belong in that project's repository, not here and not in provider-private memory. Session handoff notes such as `HANDOFF.md` stay in the project's working tree and are never committed.
 - Imported skills keep their upstream license. An `UPSTREAM.md` with source URL, commit, and local changes is optional.
 - No secrets, tokens, session caches, or machine-specific paths in Git.
 - If a request conflicts with these rules, explain the conflict and propose an amendment; don't work around it.

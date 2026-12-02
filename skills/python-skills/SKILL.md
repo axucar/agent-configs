@@ -60,8 +60,8 @@ def parse_report_file(file_path: str) -> ReportData:
 
     try:
         return ReportData.from_csv(file_path)
-    except FileNotFoundError:
-        raise FileNotFoundError(f"Report file not found: {file_path}")
+    except FileNotFoundError as err:
+        raise ReportNotFoundError(f"Report file not found: {file_path}") from err
 ```
 
 ### Data Structures

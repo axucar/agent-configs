@@ -49,7 +49,7 @@ Make sure the next session will find it: if the project's agent instruction file
 - If `HANDOFF.md` exists at the project root, read it before starting work.
 ```
 
-Do not commit `HANDOFF.md` unless the user asks. To keep it out of commits without changing the repository, suggest adding `HANDOFF.md*` to `.git/info/exclude`.
+Never commit `HANDOFF.md`. To keep it out of commits without changing the repository, suggest adding `HANDOFF.md*` to `.git/info/exclude`.
 
 ## Guidance
 
